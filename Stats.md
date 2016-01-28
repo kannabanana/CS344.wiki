@@ -1,0 +1,1 @@
+Notes: The Program is fully functional and passes the grading script. The only portion it encounters problems are the simultaneous runs (2/3). Furthermore, the replicated functions are due to the fact I used $2 and $1 as file-names instead of a variable name. This could have been avoided and reduced code bulk.
